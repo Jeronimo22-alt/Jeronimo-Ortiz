@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jerónimo Ortiz — Tecnología que trabaja para vos</title>
+  <meta name="description" content="Páginas web premium, automatizaciones con IA y avatares digitales. Jerónimo Ortiz construye presencias digitales que convierten.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Jerónimo Ortiz — Tecnología que trabaja para vos">
+  <meta property="og:description" content="Páginas web premium, automatizaciones con IA y avatares digitales.">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css?v=20260516">
+
+  <!-- No-JS fallback -->
+  <noscript>
+    <style>
+      .reveal, [data-stagger] > * { opacity: 1 !important; transform: none !important; }
+      .splash { display: none !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+
+  <!-- Skip link -->
+  <a href="#inicio" class="skip-link">Ir al contenido principal</a>
+
+  <!-- ─── SPLASH ─────────────────────────────────────────────────── -->
+  <div class="splash" data-splash aria-hidden="true">
+    <div class="splash-logo">JO</div>
+    <div class="splash-bar">
+      <div class="splash-progress"></div>
+    </div>
+  </div>
+
+  <!-- ─── CURSOR (hidden until first mousemove) ─────────────────── -->
+  <div class="cursor cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- ─── GRAIN OVERLAY ─────────────────────────────────────────── -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- ─── NAV ───────────────────────────────────────────────────── -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Navegación principal">
+    <a href="#inicio" class="nav-logo" aria-label="Jerónimo Ortiz — Inicio">JO</a>
+
+    <ul class="nav-links" role="list">
+      <li><a href="#servicios" class="nav-link">Servicios</a></li>
+      <li><a href="#trabajos" class="nav-link">Trabajos</a></li>
+      <li><a href="#proceso" class="nav-link">Proceso</a></li>
+      <li>
+        <a href="https://wa.me/5492616610062" class="nav-cta btn btn-primary" target="_blank" rel="noopener noreferrer">
+          Hablemos
+        </a>
+      </li>
+    </ul>
+
+    <button class="nav-burger" id="navBurger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navOverlay">
+      <span class="burger-line"></span>
+      <span class="burger-line"></span>
+      <span class="burger-line"></span>
+    </button>
+  </nav>
+
+  <!-- Mobile nav overlay -->
+  <div class="nav-mobile" id="navOverlay" hidden role="dialog" aria-label="Menú móvil">
+    <nav aria-label="Menú de navegación móvil">
+      <a href="#servicios" class="nav-mobile-link">Servicios</a>
+      <a href="#trabajos" class="nav-mobile-link">Trabajos</a>
+      <a href="#proceso" class="nav-mobile-link">Proceso</a>
+      <a href="#contacto" class="nav-mobile-link nav-mobile-cta">Contacto</a>
+    </nav>
+  </div>
+
+  <!-- ─── HERO ───────────────────────────────────────────────────── -->
+  <section class="hero" id="inicio" aria-label="Hero">
+    <div class="hero-mesh" id="heroMesh" aria-hidden="true"></div>
+    <div class="hero-ambient" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">
+        <span class="eyebrow-dot"></span>
+        Disponible para proyectos
+      </p>
+
+      <h1 class="hero-title">
+        Jerónimo<br>
+        <em>Ortiz.</em>
+      </h1>
+
+      <p class="hero-tagline">Tecnología que trabaja para vos.</p>
+
+      <p class="hero-sub">
+        Páginas web premium &nbsp;·&nbsp; Automatizaciones con IA &nbsp;·&nbsp; Avatares digitales
+      </p>
+
+      <div class="hero-actions">
+        <a href="https://wa.me/5492616610062" class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">
+          Hablemos
+          <svg class="btn-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <a href="#servicios" class="btn btn-ghost btn-lg">
+          Ver servicios
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <span class="scroll-label">scroll</span>
+      <span class="scroll-line"></span>
+    </div>
+  </section>
+
+  <!-- ─── SOBRE MÍ ───────────────────────────────────────────────── -->
+  <section class="about" id="sobre-mi" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="about-inner">
+        <div class="about-left">
+          <p class="section-kicker reveal">Sobre mí</p>
+          <h2 id="about-heading" class="about-title reveal">
+            Construyo presencias<br>
+            digitales que<br>
+            <em>convierten.</em>
+          </h2>
+        </div>
+
+        <div class="about-right">
+          <p class="about-text reveal">
+            Soy Jerónimo Ortiz. Combino diseño editorial de alto impacto con automatizaciones inteligentes para que tu negocio trabaje mientras dormís. Cada proyecto es único, construido desde cero para el negocio que representa.
+          </p>
+
+          <div class="about-stats" data-stagger>
+            <div class="stat-item">
+              <span class="stat-num" data-count-to="15">15</span>
+              <span class="stat-plus">+</span>
+              <span class="stat-label">proyectos<br>entregados</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-count-to="24">24</span>
+              <span class="stat-label">horas<br>disponible</span>
+            </div>
+          </div>
+
+          <a href="https://wa.me/5492616610062" class="btn btn-ghost btn-inline reveal" target="_blank" rel="noopener noreferrer">
+            Conocé más sobre mi trabajo →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SERVICIOS ──────────────────────────────────────────────── -->
+  <section class="services" id="servicios" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="services-header">
+        <p class="section-kicker reveal">Servicios</p>
+        <h2 id="services-heading" class="section-title reveal">
+          Lo que construyo<br>para <em>tu negocio.</em>
+        </h2>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- Servicio 1: Web premium -->
+        <article class="service-card reveal" data-tilt aria-label="Páginas web con diseño premium">
+          <div class="card-glow" aria-hidden="true"></div>
+          <div class="service-number">
+            <span class="mono">01</span>
+          </div>
+          <div class="service-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <rect x="2" y="6" width="28" height="20" rx="3" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M2 11h28" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="6.5" cy="8.5" r="1" fill="currentColor"/>
+              <circle cx="10.5" cy="8.5" r="1" fill="currentColor"/>
+              <circle cx="14.5" cy="8.5" r="1" fill="currentColor"/>
+              <path d="M8 18h6M8 21h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="service-title">Páginas web<br>con diseño premium</h3>
+          <p class="service-desc">
+            Diseño editorial de alto impacto. Sitios únicos que impresionan desde el primer segundo. Sin templates, sin mediocridad.
+          </p>
+          <ul class="service-features" aria-label="Características">
+            <li>
+              <span class="feature-dot" aria-hidden="true"></span>
+              Diseño 100% personalizado
+            </li>
+            <li>
+              <span class="feature-dot" aria-hidden="true"></span>
+              Animaciones fluidas y premium
+            </li>
+            <li>
+              <span class="feature-dot" aria-hidden="true"></span>
+              Optimizado para conversión
+            </li>
+          </ul>
+        </article>
+
+        <!-- Servicio 2: Automatizaciones con IA -->
+        <article class="service-card reveal" data-tilt aria-label="Automatizaciones con IA">
+          <div class="card-glow" aria-hidden="true"></div>
+          <div class="service-number">
+            <span class="mono">02</span>
+          </div>
+          <div class="service-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M16 8v4M16 20v4M8 16h4M20 16h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="16" cy="16" r="3" fill="currentColor"/>
+              <path d="M10.3 10.3l2.8 2.8M18.9 18.9l2.8 2.8M21.7 10.3l-2.8 2.8M13.1 18.9l-2.8 2.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="service-title">Automatizaciones<br>con IA</h3>
+          <p class="service-desc">
+            Tu negocio, disponible 24/7. Recepcionistas virtuales y contenido automático para que nunca pierdas un cliente.
+          </p>
+          <ul class="service-features" aria-label="Características">
+            <li>
+              <span class="feature-dot" aria-hidden="true"></span>
+              Recepcionista IA 24/7
+            </li>
+            <li>
+              <span class="feature-dot" aria-hidden="true"></span>
+              Agendamiento automático
+            </li>
+            <li>
+              <span class="feature-dot" aria-hidden="true"></span>
+              Posteo automático en redes
+            </li>
+          </ul>
+        </article>
+
+        <!-- Servicio 3: Avatares digitales -->
+        <article class="service-card reveal" data-tilt aria-label="Avatares digitales">
+          <div class="card-glow" aria-hidden="true"></div>
+          <div class="service-number">
+            <span class="mono">03</span>
+          </div>
+          <div class="service-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="11" r="5" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M4 27c0-6.627 5.373-12 12-12s12 5.373 12 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="24" cy="9" r="4" fill="var(--bg-3)" stroke="var(--accent-2)" stroke-width="1.5"/>
+              <path d="M22 9l1.5 1.5L26 7" stroke="var(--accent-2)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="service-title">Avatares<br>digitales</h3>
+          <p class="service-desc">
+            Tu doble digital. Genera contenido con tu voz y rostro para Instagram, TikTok y YouTube mientras vos hacés otra cosa.
+          </p>
+          <ul class="service-features" aria-label="Características">
+            <li>
+              <span class="feature-dot" aria-hidden="true"></span>
+              Voz y rostro personalizados
+            </li>
+            <li>
+              <span class="feature-dot" aria-hidden="true"></span>
+              Contenido en escala
+            </li>
+            <li>
+              <span class="feature-dot" aria-hidden="true"></span>
+              Para todas las plataformas
+            </li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── TRABAJOS / PORTFOLIO ───────────────────────────────────── -->
+  <section class="portfolio" id="trabajos" aria-labelledby="portfolio-heading">
+    <div class="container">
+      <p class="section-kicker reveal">Trabajos</p>
+      <h2 id="portfolio-heading" class="section-title reveal">
+        Resultados<br><em>reales.</em>
+      </h2>
+
+      <!-- 6a: Web Premium -->
+      <div class="portfolio-web">
+        <h3 class="portfolio-subsection-title reveal">Web Premium</h3>
+
+        <div class="portfolio-featured reveal" data-tilt>
+          <div class="card-glow" aria-hidden="true"></div>
+
+          <!-- Browser mockup linking to the real site -->
+          <a href="https://laboratoriobellsar.vercel.app/" target="_blank" rel="noopener noreferrer" class="browser-mockup-link" aria-label="Ver sitio web de Laboratorio Bellsar">
+          <div class="browser-mockup" aria-label="Vista previa del sitio web de Laboratorio Bellsar">
+            <div class="browser-chrome" aria-hidden="true">
+              <div class="browser-dots">
+                <span class="dot-red"></span>
+                <span class="dot-yellow"></span>
+                <span class="dot-green"></span>
+              </div>
+              <div class="browser-url">
+                <span class="mono">laboratorio-bellsar.com</span>
+              </div>
+            </div>
+            <div class="browser-screen bellsar-screen">
+              <img src="assets/img/bellsar-screenshot.png" alt="Laboratorio Bellsar — sitio web" style="width:100%;display:block;object-fit:cover;">
+            </div>
+          </div>
+          </a>
+
+          <div class="portfolio-featured-info">
+            <span class="badge badge-real">Caso real</span>
+            <h3 class="portfolio-title">Laboratorio Bellsar</h3>
+            <p class="portfolio-desc">
+              Diseño editorial de alto impacto para laboratorio de análisis clínicos. Sitio corporativo con sistema de turnos online y catálogo de estudios.
+            </p>
+            <div class="portfolio-tags" aria-label="Tecnologías">
+              <span class="tag">Web premium</span>
+              <span class="tag">Diseño editorial</span>
+              <span class="tag">Conversión</span>
+            </div>
+            <a href="https://laboratoriobellsar.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-inline" style="margin-top:0.5rem;">
+              Ver sitio en vivo →
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6b: Trabajos con IA -->
+      <div class="ai-works">
+        <h3 class="portfolio-subsection-title reveal">Avatares &amp; Automatizaciones</h3>
+
+        <div class="ai-works-grid" id="aiWorksGrid" data-stagger>
+
+          <!-- Card 1 -->
+          <div class="video-card reveal" data-video="assets/video/video avatar 1.mp4" data-category="avatar" role="button" tabindex="0" aria-label="Reproducir: Caso Avatar 01">
+            <div class="video-thumb-wrap">
+              <div class="video-thumb-placeholder" id="thumb-0" aria-hidden="true"></div>
+              <div class="video-overlay" aria-hidden="true">
+                <div class="video-play-btn" aria-hidden="true">
+                  <svg width="20" height="22" viewBox="0 0 20 22" fill="none">
+                    <path d="M2 2l16 9-16 9V2z" fill="currentColor"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <div class="video-card-info">
+              <span class="badge badge-avatar">Avatar IA</span>
+              <p class="video-card-title">Caso Avatar 01</p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="video-card reveal" data-video="assets/video/video avatar 2.mp4" data-category="avatar" role="button" tabindex="0" aria-label="Reproducir: Caso Avatar 02">
+            <div class="video-thumb-wrap">
+              <div class="video-thumb-placeholder" id="thumb-1" aria-hidden="true"></div>
+              <div class="video-overlay" aria-hidden="true">
+                <div class="video-play-btn" aria-hidden="true">
+                  <svg width="20" height="22" viewBox="0 0 20 22" fill="none">
+                    <path d="M2 2l16 9-16 9V2z" fill="currentColor"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <div class="video-card-info">
+              <span class="badge badge-avatar">Avatar IA</span>
+              <p class="video-card-title">Caso Avatar 02</p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="video-card reveal" data-video="assets/video/video avatar 3.mp4" data-category="avatar" role="button" tabindex="0" aria-label="Reproducir: Caso Avatar 03">
+            <div class="video-thumb-wrap">
+              <div class="video-thumb-placeholder" id="thumb-2" aria-hidden="true"></div>
+              <div class="video-overlay" aria-hidden="true">
+                <div class="video-play-btn" aria-hidden="true">
+                  <svg width="20" height="22" viewBox="0 0 20 22" fill="none">
+                    <path d="M2 2l16 9-16 9V2z" fill="currentColor"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <div class="video-card-info">
+              <span class="badge badge-avatar">Avatar IA</span>
+              <p class="video-card-title">Caso Avatar 03</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROCESO ────────────────────────────────────────────────── -->
+  <section class="process" id="proceso" aria-labelledby="process-heading">
+    <div class="container">
+      <p class="section-kicker reveal">Proceso</p>
+      <h2 id="process-heading" class="section-title reveal">
+        Cómo trabajamos<br><em>juntos.</em>
+      </h2>
+
+      <div class="process-steps" data-stagger>
+
+        <div class="process-step reveal">
+          <div class="step-number mono">01</div>
+          <div class="step-content">
+            <h3 class="step-title">Consulta gratuita</h3>
+            <p class="step-desc">
+              Hablamos 30 minutos. Me contás qué necesita tu negocio, yo te digo qué es posible y cómo lo enfoco.
+            </p>
+          </div>
+        </div>
+
+        <div class="process-step reveal">
+          <div class="step-number mono">02</div>
+          <div class="step-content">
+            <h3 class="step-title">Propuesta a medida</h3>
+            <p class="step-desc">
+              Armo una propuesta con alcance, tiempos y precio fijos. Sin sorpresas después.
+            </p>
+          </div>
+        </div>
+
+        <div class="process-step reveal">
+          <div class="step-number mono">03</div>
+          <div class="step-content">
+            <h3 class="step-title">Desarrollo</h3>
+            <p class="step-desc">
+              Construyo el proyecto con updates semanales. Podés ver el avance en vivo en todo momento.
+            </p>
+          </div>
+        </div>
+
+        <div class="process-step reveal">
+          <div class="step-number mono">04</div>
+          <div class="step-content">
+            <h3 class="step-title">Entrega &amp; soporte</h3>
+            <p class="step-desc">
+              Lanzamos juntos. Te dejo todo documentado y con soporte post-lanzamiento incluido.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACTO / CTA FINAL ──────────────────────────────────── -->
+  <section class="contact" id="contacto" aria-labelledby="contact-heading">
+    <div class="contact-mesh" aria-hidden="true"></div>
+    <div class="container">
+      <div class="contact-inner">
+        <p class="section-kicker reveal">Contacto</p>
+        <h2 id="contact-heading" class="contact-title reveal">
+          Tu próximo proyecto<br>empieza con<br>
+          <em>una charla.</em>
+        </h2>
+        <p class="contact-sub reveal">
+          Respondó en menos de 24 horas. Sin formularios, sin burocracia.
+        </p>
+
+        <div class="contact-actions reveal">
+          <a href="https://wa.me/5492616610062" class="btn btn-primary btn-xl contact-wa" target="_blank" rel="noopener noreferrer">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            Escribir por WhatsApp
+          </a>
+          <a href="mailto:jerortizbelelli@gmail.com" class="btn btn-ghost btn-xl contact-email">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Enviar un email
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─────────────────────────────────────────────────── -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="footer-logo">JO</span>
+          <p class="footer-tagline">Tecnología que trabaja para vos.</p>
+        </div>
+
+        <nav class="footer-links" aria-label="Links del footer">
+          <a href="#servicios">Servicios</a>
+          <a href="#trabajos">Trabajos</a>
+          <a href="#proceso">Proceso</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+
+        <div class="footer-social" aria-label="Redes sociales">
+          <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+            </svg>
+          </a>
+          <a href="https://linkedin.com/in/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <rect x="2" y="2" width="20" height="20" rx="4" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M7 10v7M7 7v.01M12 17v-4a2 2 0 014 0v4M12 10v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          <span class="mono">&copy; 2026</span> Jerónimo Ortiz. Todos los derechos reservados.
+        </p>
+        <p class="footer-made">
+          Hecho con precisión en Argentina.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ─── VIDEO LIGHTBOX MODAL ───────────────────────────────────── -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Reproduciendo video" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close aria-hidden="true"></div>
+    <div class="lightbox-box">
+      <button class="lightbox-close" data-lightbox-close aria-label="Cerrar video">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+          <path d="M1 1l16 16M17 1L1 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <div class="lightbox-video-wrap" id="lightboxVideoWrap"></div>
+    </div>
+  </div>
+
+  <!-- Scripts (defer, IIFE pattern — no ES modules) -->
+  <script defer src="lib/gsap.min.js?v=20260516"></script>
+  <script defer src="lib/ScrollTrigger.min.js?v=20260516"></script>
+  <script defer src="lib/manifest.js?v=20260516"></script>
+  <script defer src="main.js?v=20260516"></script>
+
+</body>
+</html>

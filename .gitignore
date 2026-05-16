@@ -1,0 +1,11 @@
+# Server / tools (no se sube)
+tools/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.suo
+*.user
